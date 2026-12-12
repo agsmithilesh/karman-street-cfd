@@ -15,6 +15,8 @@ What I measured:
 
 ![Vortex shedding behind the cylinder at Re 200](media/vorticity.gif)  
 
+(media/velocity.gif)
+
 ## Results
 
 All four runs are on the same medium mesh (about 32,000 quad cells).
@@ -76,25 +78,6 @@ only run the medium one. So I can't claim the results are mesh independent yet.
   the mean C_D, the lift amplitude, and gets the shedding frequency from an FFT of
   the lift signal.
 
-Every Fluent setting I used is written down in [`fluent/SETUP.md`](fluent/SETUP.md).
-
-## What's in the repo
-
-```
-mesh/cylinder.geo             geometry and mesh sizes (Gmsh)
-mesh/make_mesh.py             runs Gmsh and writes a Fluent .msh file
-mesh/check_fluent_mesh.py     checks a .msh file (closed cells, normals, area)
-mesh/cylinder_*.msh           coarse / medium / fine meshes, ready to read into Fluent
-fluent/SETUP.md               all Fluent settings
-fluent/report_files/          C_D and C_L histories from Fluent (*.out)
-analysis/analyse_forces.py    mean C_D, lift amplitude and St (FFT) from the report files
-analysis/compare_results.py   compares my results with the published values
-analysis/frames_to_video.py   turns saved Fluent frames into an MP4 / GIF
-analysis/reference_data.csv   published values and where they come from
-experiment/shedding_from_video.py   for the planned dye experiment (not used yet)
-results/my_results.csv        my final numbers
-tests/                        checks of the scripts on made-up signals
-```
 
 ## References
 
