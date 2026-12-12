@@ -1,0 +1,20 @@
+# Published values for 2D flow past an isolated circular cylinder.
+# Different papers disagree by a few percent (domain size, blockage, mesh, 2D vs 3D),
+# so treat these as a band, not one "true" number. Before quoting any of these in a
+# report, open the original paper and check the value yourself.
+#
+# kind = num (simulation) or exp (experiment)
+Re,quantity,value,kind,source
+20,Cd,2.045,num,Dennis & Chang (1970) J. Fluid Mech. 42
+20,Lw,0.94,num,Dennis & Chang (1970) J. Fluid Mech. 42
+40,Cd,1.522,num,Dennis & Chang (1970) J. Fluid Mech. 42
+40,Lw,2.345,num,Dennis & Chang (1970) J. Fluid Mech. 42
+100,Cd,1.35,num,Henderson (1995) Phys. Fluids 7
+100,St,0.164,exp,Williamson (1996) Annu. Rev. Fluid Mech. 28 (fit)
+100,Cd,1.37,num,Constant et al. (2017) Comput. Fluids
+100,St,0.165,num,Constant et al. (2017) Comput. Fluids
+200,Cd,1.338,num,Rajani et al. (2009) Appl. Math. Model. 33
+200,St,0.1936,num,Rajani et al. (2009) Appl. Math. Model. 33
+200,Cd,1.384,num,Constant et al. (2017) Comput. Fluids
+200,St,0.1802,num,Constant et al. (2017) Comput. Fluids
+200,St,0.180,exp,Williamson (1996) Annu. Rev. Fluid Mech. 28

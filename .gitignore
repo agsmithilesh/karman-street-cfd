@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Ansys files are huge. Keep them on your laptop / Google Drive, not in git.
+# Commit the report files (.out), the plots and the CSVs instead.
+*_files/
+*.wbpj
+*.wbpz
+*.cas
+*.cas.h5
+*.dat
+*.dat.h5
+*.msh
+*.msh.h5
+# ...but keep our three small 2D meshes so the repo works out of the box
+!mesh/cylinder_*.msh
+*.trn
+*.log
+*.bak
+
+# videos (link them from the README instead)
+*.mp4
+*.mov
+*.MOV
+*.avi
+
+.DS_Store
+Thumbs.db
