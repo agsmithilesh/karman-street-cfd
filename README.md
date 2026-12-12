@@ -15,7 +15,7 @@ What I measured:
 
 ![Vortex shedding behind the cylinder at Re 200](media/vorticity.gif)  
 
-(media/velocity.gif)
+![Velocitu contour at Re 200](media/velocity.gif)
 
 ## Results
 
